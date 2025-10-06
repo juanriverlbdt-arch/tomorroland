@@ -1,0 +1,99 @@
+body {
+  background-image:url(festival2.jpg) ;
+  width: 99%;
+  height: auto;
+  object-fit: auto;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  }
+  section{
+  color: rgba(0, 0, 0, 0);
+  list-style: none;
+  } 
+  p{
+  background-color: rgba(0, 0, 0, 0);
+  color: aliceblue;
+  opacity: 0.8;
+  list-style: none;
+  }
+  h1{
+  color: rgb(255, 255, 255);
+  background-color: rgba(0, 0, 0, 0.664) ;
+  opacity: 0.8;
+  list-style: none;
+  text-align: center;
+  }
+  h2{
+  color: rgb(255, 255, 255);
+  background-color: rgba(0, 0, 0, 0);
+  opacity: 0.8;
+  list-style: none;
+  }
+  ul{
+  display: flex;
+  justify-content: space-evenly ;
+  background-color: rgba(0, 0, 0, 0);
+  color: aliceblue;
+  list-style: none;
+  text-decoration: none;
+  }
+  a{
+  color: aliceblue;
+  list-style: none;
+  text-decoration: none;
+  }
+  #hero{
+  min-height: 100vh;
+  position: relative;
+  
+  
+  }
+  video{
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  z-index: -100;
+  transform: translate(-50%, -50%);
+  }
+  .capa{
+  position: absolute;
+  top: 0%;
+  height: 100%;
+  width: 100%;
+  }
+  .section{
+  display: flex;
+  color: rgb(30, 255, 0);
+  
+  }
+  
+  .article{
+  color: red;
+  }
+  
+  
+  .zoom { 
+  width: 40px;
+  height: auto;
+  transition: transform 0.5s ease;
+  } 
+  
+  .zoom:hover { 
+  transform: scale(1.5); 
+  }
+  
+  .zoom img { width: 40px; 
+  height: auto; 
+  transition: transform 0.5s ease; 
+  } 
+  
+  li.nav-item {
+  padding-right: 205px;
+  }
+  
